@@ -3,7 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Binder Scanner - PokeBinderDex</title>
+    <title>Pokémon Binder Scanner: Scan Your Cards and Sort Them | PokeBinderDex</title>
+    <meta name="description" content="Upload photos of your Pokémon cards, detect them automatically, see stats by type and generation, and download a PDF to sort your binder.">
+    <link rel="canonical" href="https://pokebinderdex.com/scanner.html">
+    <meta property="og:title" content="Pokémon Binder Scanner: Scan Your Cards and Sort Them | PokeBinderDex">
+    <meta property="og:description" content="Upload photos of your Pokémon cards, detect them automatically, see stats by type and generation, and download a PDF to sort your binder.">
+    <meta property="og:url" content="https://pokebinderdex.com/scanner.html">
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
     <script type="module" src="scanner.js"></script>
     <link rel="stylesheet" href="scanner.css">
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
@@ -13,8 +19,8 @@
 <body>
 <header> 
         <div class="header">
-            <h1>Binder Scanner</h1>
-            <p>Sort your collection easily</p>
+            <h1>Pokémon Binder Scanner</h1>
+            <p>Scan your Pokémon cards and sort your collection easily</p>
             <img src="assets/scanner_logo.webp" alt="Scanner Logo" id="scanner_logo">
             <a href="https://pokebinderdex.com" class="home-btn"><span class="home-text">🏠 PokeBinderDex</span> </a>
         </div>
@@ -67,7 +73,7 @@
             </div>
             
             <div class="tutorial-video-container">
-                <video class="tutorial-video" autoplay muted loop playsinline>
+                <video class="tutorial-video" muted loop playsinline preload="none">
                     <source src="assets/tutorial.mp4" type="video/mp4">
                     Your browser does not support the video tag.
                 </video>
@@ -86,7 +92,7 @@
         
             <!-- Upload area -->
             <div class="upload-area" id="uploadArea">
-                <img src="assets/upload.webp" id="upload"> 
+                <img src="assets/upload.webp" id="upload" alt="Upload card photos"> 
                 <h5>Drop your image here or click to select</h5>
                 <input type="file" id="fileInput" class="file-input" accept="image/*" multiple>
             
